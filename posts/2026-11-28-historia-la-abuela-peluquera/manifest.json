@@ -1,0 +1,22 @@
+{
+  "resumen": "La abuela peluquera",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:la-abuela-peluquera"
+  ],
+  "feed": [],
+  "historia": "la-abuela-peluquera",
+  "qc": {
+    "duracion": 33,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.074
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.96,
+    "oido": "¿Tu abuela también dice que ella corta mejor? Pablo quería ahorrarse la barbería este mes y su abuela se ofreció encantada. Yo pelaba a tu abuelo en el 82, le dice. Tijeras de costura y un cuenco en la cabeza. Mucho cariño y ni un espejo. Quitan el cuenco. Silencio. Pablo lleva un casco perfecto. Sale a la calle y todo el barrio lo mira. Hasta el perro del vecino se queda mirando. La próxima vez, Pablo lo tiene clarísimo. Y la abuela, a lo suyo, a hacer croquetas. Busca su barbería en Chairio. Ve si está abierta y desde cuánto cueste cada servicio y reserva sin llamar. Reserva en Chairio."
+  },
+  "carpeta": "posts/2026-11-28-historia-la-abuela-peluquera"
+}
