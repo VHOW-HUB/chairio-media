@@ -1,0 +1,22 @@
+{
+  "resumen": "¿Sábado y sin cita?",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:cola-del-sabado"
+  ],
+  "feed": [],
+  "historia": "cola-del-sabado",
+  "qc": {
+    "duracion": 30.1,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.079
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.99,
+    "oido": "¿Sábado por la mañana y sin cita? Lucía quiere cortarse las puntas antes de la cena, así que se planta en su barbería sin avisar. Y se encuentra esto. Cinco personas delante. Se sienta en la silla de fuera. Mira el móvil. Mira la hora. Mira el móvil. Una hora después, sigue ahí. Y llega tarde a la cena. El sábado siguiente lo hace diferente. Reserva su hora de casa, en un momento. Llega justo a su turno y se sienta directa. En Chairio tiene su cita con el día, la hora y cómo llegar. Y al llegar, enseña su código QR. Reserva en chairio.es. Subtítulos realizados por la comunidad de Amara.org"
+  },
+  "carpeta": "posts/2026-11-30-historia-cola-del-sabado"
+}
