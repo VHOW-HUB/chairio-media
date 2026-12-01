@@ -1,0 +1,22 @@
+{
+  "resumen": "Una historia de amor… y plantones",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:el-planton"
+  ],
+  "feed": [],
+  "historia": "el-planton",
+  "qc": {
+    "duracion": 33.7,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.072
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.95,
+    "oido": "Una historia de amor y de plantones, Tony lo tenía todo preparado, las 5 en punto, su cliente de siempre, mira la puerta, nada, mira el reloj, nada, la silla, vacía esperando, en su cabeza suena un violín triste, le escribe, visto, sin respuesta, una tarde entera para un hueco que nadie usa, pero esta historia tiene final feliz, ahora si alguien no puede venir, cancela con tiempo y el hueco vuelve a quedar libre para otro, con Chairio tus clientes cancelan gratis hasta 5 horas antes y cuando llegan escanea su código y queda apuntado que vinieron, da de alta tu valentía en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-01-historia-el-planton"
+}
