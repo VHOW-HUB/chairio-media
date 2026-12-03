@@ -1,0 +1,22 @@
+{
+  "resumen": "¿Cuánto gastas al mes en cortes?",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:pagar-cada-corte"
+  ],
+  "feed": [],
+  "historia": "pagar-cada-corte",
+  "qc": {
+    "duracion": 45.2,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.065
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "¿Sabes cuánto te gastas al mes en cortes? Este es Marcos y le gusta ir siempre bien peinado. Se corta el pelo cada dos semanas y cada vez paga el corte suelto. Un día, a fin de mes, se pone a hacer cuentas. Un corte, otro corte, el arreglo de barba y se lleva un buen susto. Pero no quiere ir peor peinado, así que se lo comenta a su barbero. Y descubre que puede hacerse socio. Paga una cuota al mes y sus cortes van incluidos. Y si algún mes no le cuadra, se da de baja. En Chairio, entra en su barbería, elige la membresía que le va y se hace socio en un momento. Reserva en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-03-historia-pagar-cada-corte"
+}
