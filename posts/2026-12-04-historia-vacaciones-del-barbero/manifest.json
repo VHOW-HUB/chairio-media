@@ -1,0 +1,22 @@
+{
+  "resumen": "Vacaciones… con el móvil sonando",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:vacaciones-del-barbero"
+  ],
+  "feed": [],
+  "historia": "vacaciones-del-barbero",
+  "qc": {
+    "duracion": 43.4,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-thunder.mp3",
+    "musicaVolumen": 0.091
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.95,
+    "oido": "¿Te vas de vacaciones y el móvil no para? Rafa llevaba un año entero sin descansar. Por fin se va una semana a la playa. Se tumba, cierra los ojos y suena el móvil. Rafa, ¿me cortas el jueves? Otro mensaje. Y otro. Y otro. Contesta entre hola y hola. Hasta el socorrista le pide hora. Vuelve más cansado de lo que se fue. Las próximas vacaciones lo deja todo apuntado. Y esta vez el móvil ni se entera. Con Chirio y el Plan Pro, cada barbero tiene su horario y sus vacaciones. Esos días nadie puede reservar con él. Da de alta tu barbería con Chirio.es"
+  },
+  "carpeta": "posts/2026-12-04-historia-vacaciones-del-barbero"
+}
