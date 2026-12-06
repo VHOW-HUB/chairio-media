@@ -1,0 +1,22 @@
+{
+  "resumen": "Se le olvidó la cita",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:se-me-olvido"
+  ],
+  "feed": [],
+  "historia": "se-me-olvido",
+  "qc": {
+    "duracion": 36.8,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-head-bang.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "Alguna vez se te ha olvidado una cita? Hugo pidió cita hace dos semanas y se le fue de la cabeza por completo. Pasan los días y una tarde de repente se acuerda. La cita era a las cinco y ya son las seis y media. Ha dejado el hueco colgado y ni se ha enterado. Con Chairio eso no vuelve a pasar. La cita queda en mis citas. La añades a tu calendario y te llegan los avisos al móvil. Y si no puedes ir, cancelas gratis hasta cinco horas antes. Reserva en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-06-historia-se-me-olvido"
+}
