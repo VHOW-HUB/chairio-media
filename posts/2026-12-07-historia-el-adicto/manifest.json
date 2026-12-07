@@ -1,0 +1,22 @@
+{
+  "resumen": "Dani tiene un problema",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:el-adicto"
+  ],
+  "feed": [],
+  "historia": "el-adicto",
+  "qc": {
+    "duracion": 38,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap.mp3",
+    "musicaVolumen": 0.11
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.95,
+    "oido": "Danny tiene un problema. Empezó una vez al mes, luego cada tres semanas. Ahora no aguanta ni 15 días. Lo nota cada mañana en el espejo. Le tiemblan las manos. Sus amigos ya se han dado cuenta. Pero él sabe dónde conseguirlo. Siempre el mismo sitio, siempre la misma persona. Su barbero. Danny está enganchado al corte recién hecho. Por eso se ha hecho socio de su barbería, en Chairío. Una cuota al mes, sus cortes incluidos y reservas sin llamar. Reserva en Chairío.es"
+  },
+  "carpeta": "posts/2026-12-07-historia-el-adicto"
+}
