@@ -1,0 +1,22 @@
+{
+  "resumen": "Dos citas a la misma hora",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:libreta-de-citas"
+  ],
+  "feed": [],
+  "historia": "libreta-de-citas",
+  "qc": {
+    "duracion": 31.5,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-electro-vibes.mp3",
+    "musicaVolumen": 0.053
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.94,
+    "oido": "Esta es la libreta de citas de Marta. Apunta cada cita a boli, entre corte y corte. Un nombre aquí, un tachón allá. Hasta que un martes, aparecen dos clientes a la misma hora. Y los dos tienen razón. Uno se va enfadado. Mal rollo. La libreta no avisa de esas cosas. Con Cheirío, la agenda está siempre al día. Solo se puede reservar en los huecos libres y dentro de tu horario. Se acabaron los cruces. La Ciudad de Alta, Tu Barbería. Cheirío, puntual."
+  },
+  "carpeta": "posts/2026-12-07-historia-libreta-de-citas"
+}
