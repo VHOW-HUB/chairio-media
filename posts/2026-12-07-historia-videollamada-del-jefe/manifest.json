@@ -1,0 +1,22 @@
+{
+  "resumen": "¿Pelo o gato dormido?",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:videollamada-del-jefe"
+  ],
+  "feed": [],
+  "historia": "videollamada-del-jefe",
+  "qc": {
+    "duracion": 28.9,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "edm-cat-walk.mp3",
+    "musicaVolumen": 0.117
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.98,
+    "oido": "Lunes, videollamada con toda la oficina. Todo va bien, hasta que habla el jefe. ¿Eso de tu cabeza es pelo o un gato dormido? La oficina entera se ríe. Él apaga la cámara con dignidad y hace lo único sensato. Abre Chairio. Elige servicio, día y una hora libre y reservas en dos toques, sin llamar. Reserva en chairio.es"
+  },
+  "carpeta": "posts/2026-12-07-historia-videollamada-del-jefe"
+}
