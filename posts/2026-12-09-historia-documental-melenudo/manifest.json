@@ -1,0 +1,22 @@
+{
+  "resumen": "El melenudo urbano",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:documental-melenudo"
+  ],
+  "feed": [],
+  "historia": "documental-melenudo",
+  "qc": {
+    "duracion": 35.3,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-need-for-speed.mp3",
+    "musicaVolumen": 0.1
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.95,
+    "oido": "En lo más profundo de la ciudad, habita una especie poco común, el melenudo urbano. Se esconde bajo la capucha, huye de los espejos y en los días de viento, sufre. Pero algo ha cambiado. Esta mañana busca un refugio, un lugar donde le entiendan. Asombroso, ha encontrado una barbería. En el buscador de Chairio, encuentras barberías por nombre, ciudad o calle. Ves fotos, precios y si están abiertas y reservas."
+  },
+  "carpeta": "posts/2026-12-09-historia-documental-melenudo"
+}
