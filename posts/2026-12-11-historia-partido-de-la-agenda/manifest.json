@@ -1,0 +1,22 @@
+{
+  "resumen": "El partido de cada día",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:partido-de-la-agenda"
+  ],
+  "feed": [],
+  "historia": "partido-de-la-agenda",
+  "qc": {
+    "duracion": 32.6,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-thunder.mp3",
+    "musicaVolumen": 0.111
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.99,
+    "oido": "Y empieza el partido. Diego, solo contra todo. Corta, y suena el teléfono. Lo esquiva. Sigue cortando. Entra un mensaje por la banda. Otro cliente pide hueco desde la silla. Diego no da abasto. Y en el último minuto, vuelve a sonar el teléfono. Con Chairio, cambia el partido. Las reservas entran solas en tu agenda. Por día o por semana, y por barbero. Da de alta tu barbería en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-11-historia-partido-de-la-agenda"
+}
