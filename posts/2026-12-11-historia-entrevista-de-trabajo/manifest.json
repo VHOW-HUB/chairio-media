@@ -1,0 +1,22 @@
+{
+  "resumen": "La entrevista es mañana",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:entrevista-de-trabajo"
+  ],
+  "feed": [],
+  "historia": "entrevista-de-trabajo",
+  "qc": {
+    "duracion": 28,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-head-bang.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.98,
+    "oido": "Mañana, la entrevista de su vida. El currículum, listo. La ropa, planchada. Las respuestas, ensayadas. Todo bajo control, hasta que se mira el pelo. Son las 11 de la noche. No hay a quién llamar, pero sí hay Chairio. Reservas a cualquier hora desde el móvil. Ves los huecos libres de mañana y eliges uno antes de la entrevista. Reserva en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-11-historia-entrevista-de-trabajo"
+}
