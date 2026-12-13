@@ -1,0 +1,22 @@
+{
+  "resumen": "La receta secreta",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:la-receta"
+  ],
+  "feed": [],
+  "historia": "la-receta",
+  "qc": {
+    "duracion": 30.6,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-electro-vibes.mp3",
+    "musicaVolumen": 0.055
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.96,
+    "oido": "Hoy, en Cocina Tu Barbería, la receta de una barbería que se llena. Primero, unas fotos bien doradas del local. Una pizca de horario. Los servicios, con su precio al punto. Se mezcla todo y se emplata. El resultado, una página que da hambre de reservar. En Chairio, tu barbería tiene su página con fotos, servicios, precios y horario. Lista para que tus clientes reserven. Da de Alta Tu Barbería."
+  },
+  "carpeta": "posts/2026-12-13-historia-la-receta"
+}
