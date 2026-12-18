@@ -1,0 +1,22 @@
+{
+  "resumen": "El interrogatorio",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:el-interrogatorio"
+  ],
+  "feed": [],
+  "historia": "el-interrogatorio",
+  "qc": {
+    "duracion": 33.1,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap.mp3",
+    "musicaVolumen": 0.106
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.99,
+    "oido": "Sala de interrogatorios. 9 de la noche. ¿Cuántos clientes tuviste ayer? No lo sabe. ¿Y mañana? ¿Quién entra el primero? Saca su libreta. No entiende ni su propia letra. Última pregunta. ¿Vienes a cenar el domingo o no? Su madre. Cada semana, lo mismo. Ahora la respuesta la tiene en el móvil. Con Chairio abres el panel y ves las citas de hoy. Y en la agenda, cada día y cada barbero. Todo al día. Da de alta tu barbería en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-18-historia-el-interrogatorio"
+}
