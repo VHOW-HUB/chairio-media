@@ -1,0 +1,22 @@
+{
+  "resumen": "Esta noche se escapa",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:la-fuga"
+  ],
+  "feed": [],
+  "historia": "la-fuga",
+  "qc": {
+    "duracion": 34,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-thunder.mp3",
+    "musicaVolumen": 0.097
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.98,
+    "oido": "Lleva aquí encerrado desde las 8 de la mañana. Ha marcado los días en la pared. Esta noche se escapa. Apaga las luces. Llega hasta la puerta. Y suena el móvil. ¿Me coges ahora que salgo de trabajar? Las 10 y media de la noche. Vuelve a encender la luz. Su condena, no tener horario. Con Chairio pones tu horario y tu descanso. Y tus clientes solo pueden reservar dentro de ese horario. Cuando cierras, cierras. Da de alta tu barbería en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-18-historia-la-fuga"
+}
