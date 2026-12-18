@@ -1,0 +1,22 @@
+{
+  "resumen": "El plan perfecto",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:el-golpe-del-sabado"
+  ],
+  "feed": [],
+  "historia": "el-golpe-del-sabado",
+  "qc": {
+    "duracion": 35.2,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.072
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.94,
+    "oido": "Llevan semanas preparándolo. Un plan perfecto. Los relojes sincronizados. El objetivo, una barbería del centro. Sólo hay una oportunidad. Sábado, 10 de la mañana. 3, 2, 1, ahora. El botín, el último hueco del sábado. Y todo esto se podía hacer desde el sofá. Con Chairio ves las horas libres y reservas la que quieres en dos toques. Sin planes ni carreras. Reserva en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-18-historia-el-golpe-del-sabado"
+}
