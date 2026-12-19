@@ -1,0 +1,22 @@
+{
+  "resumen": "Una historia de amor",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:carta-de-amor"
+  ],
+  "feed": [],
+  "historia": "carta-de-amor",
+  "qc": {
+    "duracion": 33.3,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-head-bang.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.99,
+    "oido": "Se conocieron hace 10 años. Desde entonces, se entienden sin hablar. Él siempre vuelve. Aunque una vez se fue con otro. Y no salió bien. Volvió con el corazón en la mano. Y le perdonó. Su barbero de toda la vida. Esta vez va en serio. Se ha hecho socio de su barbería en Chairio. Una cuota al mes, sus cortes incluidos y sin permanencia. Reserva en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-19-historia-carta-de-amor"
+}
