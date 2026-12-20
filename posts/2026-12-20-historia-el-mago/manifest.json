@@ -1,0 +1,22 @@
+{
+  "resumen": "El truco imposible",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:el-mago"
+  ],
+  "feed": [],
+  "historia": "el-mago",
+  "qc": {
+    "duracion": 35,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-electro-vibes.mp3",
+    "musicaVolumen": 0.06
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.99,
+    "oido": "Damas y caballeros, para mi próximo truco, haré desaparecer las colas del sábado. Abra cadabra. Pero la cola sigue ahí. Y crece. Lo intenta otra vez. Nada. Hasta que descubre el truco de verdad. Y la cola desaparece. Con Chairio, tus clientes reservan su hora, y la cita entra en tu agenda. Cada uno llega a su hora, sin colas en la puerta. Da de alta tu barbería en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-20-historia-el-mago"
+}
