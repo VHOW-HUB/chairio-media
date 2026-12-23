@@ -1,0 +1,22 @@
+{
+  "resumen": "Las excusas más absurdas",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:excusas-imposibles"
+  ],
+  "feed": [],
+  "historia": "excusas-imposibles",
+  "qc": {
+    "duracion": 26.4,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.98,
+    "oido": "Lunes. No se presenta a su cita. Su excusa. El perro se comió el calendario. Siguiente cita. Tampoco va. Se quedó atrapado en una puerta giratoria. Tercera cita. Un ganso le robó las llaves. El barbero ya no sabe si reír o llorar. Hasta que un amigo le enseña el móvil. Con Chirio, la cita te llega en los avisos. La añades a tu calendario y, si no puedes ir, la cancelas gratis hasta cinco horas antes. Reserva en Chirio.es."
+  },
+  "carpeta": "posts/2026-12-23-historia-excusas-imposibles"
+}
