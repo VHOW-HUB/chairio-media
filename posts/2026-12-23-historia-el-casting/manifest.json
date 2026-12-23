@@ -1,0 +1,22 @@
+{
+  "resumen": "La gran final",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:el-casting"
+  ],
+  "feed": [],
+  "historia": "el-casting",
+  "qc": {
+    "duracion": 25.5,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-need-for-speed.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "Esta noche la gran final. Tres concursantes. Primera prueba. Un degradado en tres minutos. El jurado no parpadea. Segunda prueba. Barba con navaja. Y el veredicto es... os quedáis los tres. Se apagan los focos. Tres barberos y tres agendas. En Chairio cada barbero tiene su cuenta y sólo ve lo suyo. Su horario, sus vacaciones y sus citas. Y tú lo ves todo. Da de alta tu barbería en Chairio.es"
+  },
+  "carpeta": "posts/2026-12-23-historia-el-casting"
+}
