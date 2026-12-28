@@ -1,0 +1,22 @@
+{
+  "resumen": "Tu madre cuando te cortas el pelo",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:tu-madre-y-tu-pelo"
+  ],
+  "feed": [],
+  "historia": "tu-madre-y-tu-pelo",
+  "qc": {
+    "duracion": 19.7,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "Hijo, córtate ese pelo. Lunes. Ese pelo. Martes. ¿Y ese pelo? Vale. Se lo corta. Llega a casa. Su madre lo mira. Silencio. Con lo bonito que lo tenías. La cita, en cambio, es fácil. Con Chairio, eliges día y hora sin llamar. Mándaselo a tu madre."
+  },
+  "carpeta": "posts/2026-12-28-historia-tu-madre-y-tu-pelo"
+}
