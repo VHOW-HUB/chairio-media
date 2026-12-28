@@ -7,16 +7,16 @@
   "feed": [],
   "historia": "los-cinco-clientes",
   "qc": {
-    "duracion": 18.1,
+    "duracion": 15.2,
     "problemas": [],
     "storyboard": "storyboard.png",
-    "musica": "house-lets-move.mp3",
+    "musica": "trap-thunder.mp3",
     "musicaVolumen": 0.12
   },
   "escucha": {
     "ok": true,
-    "entendido": 0.87,
-    "oido": "1. Llego en 5 minutitos. 2. Quiero este corte. 3. El que se duerme. 4. El que sabe más que tú. ¿Y el quinto? El quinto... no ha venido. Con Chairio ves de un vistazo quién viene y a qué hora. Etiqueta al número 1."
+    "entendido": 0.89,
+    "oido": "1. Llego en cinco minutitos. 2. Quiero este corte. 3. El que se duerme. 4. El que sabe más que tú. ¿Y el quinto? El quinto no ha venido. Con Chairio, ves de un vistazo quién viene y a qué hora. Etiqueta al número 1."
   },
   "carpeta": "posts/2026-12-28-historia-los-cinco-clientes"
 }
