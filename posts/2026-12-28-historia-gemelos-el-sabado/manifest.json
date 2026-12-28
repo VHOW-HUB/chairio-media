@@ -1,0 +1,22 @@
+{
+  "resumen": "Con cita vs. sin cita",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:gemelos-el-sabado"
+  ],
+  "feed": [],
+  "historia": "gemelos-el-sabado",
+  "qc": {
+    "duracion": 21,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "house-lets-move.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "Luis y Leo. Gemelos. Mismo pelo. Sábado. Luis va sin cita. Leo, con cita. Entra y se sienta. Luis sigue esperando. Leo ya está en la playa. Luis sigue. Le ha crecido la barba. Cerramos. Vuelve el lunes. Leo reservó en Chairio. Servicio, día y hora libre. Tú eres Luis o Leo."
+  },
+  "carpeta": "posts/2026-12-28-historia-gemelos-el-sabado"
+}
