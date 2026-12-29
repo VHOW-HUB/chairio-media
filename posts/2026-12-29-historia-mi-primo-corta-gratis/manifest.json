@@ -1,0 +1,22 @@
+{
+  "resumen": "«Tranqui, yo te lo corto»",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:mi-primo-corta-gratis"
+  ],
+  "feed": [],
+  "historia": "mi-primo-corta-gratis",
+  "qc": {
+    "duracion": 15.5,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-head-bang.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "Tranqui primo, he visto tutoriales. Gratis. ¿Qué puede salir mal? La máquina arranca. Uy. Nunca es buena señal un... Uy. Al día siguiente, boda. Mejor busca barbería en Chairío. Ves cuál está abierta y desde cuánto cuesta. Mándaselo a ese primo."
+  },
+  "carpeta": "posts/2026-12-29-historia-mi-primo-corta-gratis"
+}
