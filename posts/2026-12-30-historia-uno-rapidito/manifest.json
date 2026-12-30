@@ -7,16 +7,16 @@
   "feed": [],
   "historia": "uno-rapidito",
   "qc": {
-    "duracion": 20.2,
+    "duracion": 17.1,
     "problemas": [],
     "storyboard": "storyboard.png",
     "musica": "trap-electro-vibes.mp3",
-    "musicaVolumen": 0.066
+    "musicaVolumen": 0.075
   },
   "escucha": {
     "ok": true,
     "entendido": 0.98,
-    "oido": "Dos minutos y a casa. La puerta se abre, despacio. ¿Te da tiempo a uno rapidito? Lleva seis meses sin cortarse. Una hora después y la barba ya que estamos. En Chirio tú pones el horario y reservan sólo en tus huecos libres. Mándaselo a un barbero."
+    "oido": "Dos minutos y a casa. La puerta se abre. Despacio. ¿Te da tiempo a uno rapidito? Lleva seis meses sin cortarse. Una hora después y la barba, ya que estamos. En Chairio tú pones el horario y reservan sólo en tus huecos libres. Mándaselo a su barbero."
   },
   "carpeta": "posts/2026-12-30-historia-uno-rapidito"
 }
