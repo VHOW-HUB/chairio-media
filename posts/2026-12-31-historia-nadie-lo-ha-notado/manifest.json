@@ -1,0 +1,22 @@
+{
+  "resumen": "Te cortas el pelo y NADIE lo nota",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:nadie-lo-ha-notado"
+  ],
+  "feed": [],
+  "historia": "nadie-lo-ha-notado",
+  "qc": {
+    "duracion": 14.9,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "edm-cat-walk.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.98,
+    "oido": "Sales de la barbería y eres otro. Llegas a casa. Te colocas de perfil. Nada. Te pones debajo de la lámpara. Nada. Oye, ¿has cambiado las cortinas? En Chairo ves las barberías, sus fotos y desde cuánto cuestan. Mándaselo a quien nunca lo nota."
+  },
+  "carpeta": "posts/2026-12-31-historia-nadie-lo-ha-notado"
+}
