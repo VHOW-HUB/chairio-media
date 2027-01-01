@@ -1,0 +1,22 @@
+{
+  "resumen": "Enero en 2 barberías iguales",
+  "publico": "barberias",
+  "pantallas": [
+    "historia:gemelos-en-enero"
+  ],
+  "feed": [],
+  "historia": "gemelos-en-enero",
+  "qc": {
+    "duracion": 17.3,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap-need-for-speed.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 0.91,
+    "oido": "Enero. Dos gemelos. Dos barberías. Robert mira la puerta. La puerta mira a Robert. Entra alguien. Pregunta por el baño. Raúl también tiene días flojos. Pero Raúl tiene socios. Con Chairio, tus clientes te hacen socios y pagan una cuota cada mes. Robert o Raúl."
+  },
+  "carpeta": "posts/2027-01-01-historia-gemelos-en-enero"
+}
