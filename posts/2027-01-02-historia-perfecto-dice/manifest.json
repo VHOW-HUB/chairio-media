@@ -1,0 +1,22 @@
+{
+  "resumen": "Cuando el barbero dice «¿te gusta?»",
+  "publico": "clientes",
+  "pantallas": [
+    "historia:perfecto-dice"
+  ],
+  "feed": [],
+  "historia": "perfecto-dice",
+  "qc": {
+    "duracion": 17.9,
+    "problemas": [],
+    "storyboard": "storyboard.png",
+    "musica": "trap.mp3",
+    "musicaVolumen": 0.12
+  },
+  "escucha": {
+    "ok": true,
+    "entendido": 1,
+    "oido": "El barbero te pone el espejo detrás y te pregunta si te gusta y la verdad es que no, no te gusta nada. Por dentro estás gritando, pero por fuera sonríes y le dices que ha quedado perfecto. Le dejas propina y encima le pides cita para el mes que viene. La próxima vez, mira antes las fotos de la barbería en Chairio y elige con calma. Mándaselo a ese amigo que siempre dice que está perfecto."
+  },
+  "carpeta": "posts/2027-01-02-historia-perfecto-dice"
+}
